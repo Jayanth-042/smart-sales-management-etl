@@ -13,7 +13,7 @@ def get_db_connection():
     return mysql.connector.connect(
         host="localhost",
         user="sales_user",
-        password=os.getenv("REDACTED"),
+        password=os.getenv("DB_PASSWORD"),
         database="smart_sales_db"
     )
 
